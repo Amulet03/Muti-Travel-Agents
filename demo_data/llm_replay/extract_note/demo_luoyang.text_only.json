@@ -1,0 +1,5 @@
+{
+ "task": "extract_note",
+ "source": "演示数据固定条目",
+ "output": "{\"cities\":[\"洛阳\"],\"places\":[],\"pending\":[\"正文只说“信息都在图里”，图片内容未提供\"]}"
+}

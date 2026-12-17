@@ -1,0 +1,56 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  --color-canvas: #f6f7fb;
+  --color-card: #ffffff;
+  --color-ink: #14161c;
+  --color-mute: #6b7280;
+  --color-line: #e6e8ef;
+  --color-brand: #e4572e;
+  --color-brand-soft: #fff0eb;
+  --color-sky: #2563eb;
+  --color-sky-soft: #edf3ff;
+  --color-good: #12805c;
+  --color-good-soft: #e9f7f1;
+  --color-warn: #b45309;
+  --color-warn-soft: #fff6e5;
+}
+
+html, body {
+  background: var(--color-canvas);
+  color: var(--color-ink);
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  font-size: 15.5px;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4 { font-weight: 650; letter-spacing: -0.01em; }
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: #d7dae3; border-radius: 999px; }
+::-webkit-scrollbar-track { background: transparent; }
+
+/* Leaflet 站点标记 */
+.pin {
+  display: grid; place-items: center;
+  width: 30px; height: 30px; border-radius: 999px;
+  font-size: 13px; font-weight: 700; color: #fff;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, .28);
+  border: 2px solid #fff;
+}
+.pin.visit { background: #2563eb; }
+.pin.meal { background: #e4572e; }
+.pin.hotel { background: #12805c; }
+.pin.transport { background: #64748b; }
+.pin.active { transform: scale(1.18); box-shadow: 0 0 0 6px rgba(37, 99, 235, .18), 0 2px 8px rgba(15, 23, 42, .3); }
+.leaflet-container { font: inherit; background: #eef1f6; }
+.leaflet-control-attribution { font-size: 10px !important; }
+
+/* 克制的入场动效 */
+@keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.rise { animation: rise .22s ease-out both; }
